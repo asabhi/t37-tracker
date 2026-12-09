@@ -1,0 +1,115 @@
+{
+  "animal": "T37 / GFD-22",
+  "description": "12-year-old male Bengal tiger, captured in Gudalur (Nilgiris) in Sept 2026, housed at the Rescue & Rehabilitation Centre, Arignar Anna Zoological Park, Vandalur.",
+  "status": "at_large",
+  "escapedAt": "2026-12-05T00:00:00+05:30",
+  "capture": null,
+  "mapCenter": [12.8860, 80.0870],
+  "notes": "Coordinates are APPROXIMATE placements around the Vandalur zoo / rescue centre campus, drawn from place names in news reports - officials have not published GPS fixes. To add a sighting, append an object to 'sightings' (keep chronological order). When the tiger is captured set status to 'captured' and fill 'capture' with the same fields as a sighting.",
+  "sightings": [
+    {
+      "id": 1,
+      "time": "2026-12-04T21:00:00+05:30",
+      "timeApprox": true,
+      "label": "Last seen in enclosure (fed)",
+      "place": "Rescue & Rehabilitation Centre enclosure, Vandalur",
+      "lat": 12.8838,
+      "lng": 80.0848,
+      "precision": "reported",
+      "detail": "Forest Minister said T37 was inside the enclosure when fed on Friday night.",
+      "sources": [
+        { "title": "Daily Jagran", "url": "https://www.thedailyjagran.com/india/news/chennai-zoo-on-alert-after-maneating-tiger-goes-missing-massive-search-with-10-drones-50-forest-staff-launched-10338785" }
+      ]
+    },
+    {
+      "id": 2,
+      "time": "2026-12-05T07:00:00+05:30",
+      "timeApprox": true,
+      "label": "Found missing - Day 1",
+      "place": "Rescue & Rehabilitation Centre, Vandalur",
+      "lat": 12.8845,
+      "lng": 80.0860,
+      "precision": "reported",
+      "detail": "Enclosure found damaged on Saturday morning; a latch failure is suspected. Zoo closed, red alert issued.",
+      "sources": [
+        { "title": "News24", "url": "https://news24online.com/india/chennai-on-high-alert-man-eater-tiger-escapes-vandalur-zoo-red-alert-issued-10-drones-and-armed-cops-deployed/960250/" },
+        { "title": "Dynamite News", "url": "https://www.dynamitenews.com/national/tiger-t-37-vandalur-zoo-chennai-massive-search-operation" }
+      ]
+    },
+    {
+      "id": 3,
+      "time": "2026-12-06T08:00:00+05:30",
+      "timeApprox": true,
+      "label": "First sighting / thermal detection - Day 2",
+      "place": "Near Advanced Institute for Wildlife Conservation (AIWC), next to the rescue centre",
+      "lat": 12.8885,
+      "lng": 80.0895,
+      "precision": "reported",
+      "detail": "Thermal drones detected the tiger inside the 92-ha rescue centre; Chief Wildlife Warden said search narrowed to about 2 sq km.",
+      "sources": [
+        { "title": "The Hans India", "url": "https://www.thehansindia.com/news/cities/chennai/search-for-escaped-tiger-narrowed-to-2-sq-km-area-1149195" },
+        { "title": "OneIndia", "url": "https://www.oneindia.com/chennai/chennai-zoo-missing-man-eater-tiger-spotted-inside-nearby-wildlife-rescue-centre-8280771.html" },
+        { "title": "Indian Masterminds", "url": "https://indianmasterminds.com/news/tamil-nadu-vandalur-zoo-tiger-escape-spotted-256108/" }
+      ]
+    },
+    {
+      "id": 4,
+      "time": "2026-12-07T04:45:00+05:30",
+      "timeApprox": false,
+      "label": "Ground patrol sighting - Day 3",
+      "place": "Inside rescue centre campus",
+      "lat": 12.8868,
+      "lng": 80.0840,
+      "precision": "reported",
+      "detail": "A ground patrol team saw the tiger at about 4:45 am; officials reviewing 26 camera traps.",
+      "sources": [
+        { "title": "The News Minute", "url": "https://www.thenewsminute.com/tamil-nadu/search-for-escaped-vandalur-tiger-enters-third-day-animal-spotted-on-campus" }
+      ]
+    },
+    {
+      "id": 5,
+      "time": "2026-12-08T06:00:00+05:30",
+      "timeApprox": true,
+      "label": "Seen on the Vandalur-Kelambakkam Road - Day 4",
+      "place": "Campus entrance onto Vandalur-Kelambakkam Road",
+      "lat": 12.8925,
+      "lng": 80.0935,
+      "precision": "reported",
+      "detail": "Seen leaving the centre's entrance area onto the road, then retreating into the forest. Schools in Vandalur taluk shut. (Some outlets place this on Monday night/Tuesday early morning; most say early 8 Dec.)",
+      "sources": [
+        { "title": "Khaleej Times", "url": "https://www.khaleejtimes.com/world/asia/escaped-tiger-spotted-india-vandalur-road-schools-colleges-shut" },
+        { "title": "Nature World News", "url": "https://www.natureworldnews.com/articles/74315/20261208/madras-high-court-orders-escaped-vandalur-tiger-t-37-captured-alive-not-killed-near-chennai.htm" }
+      ]
+    },
+    {
+      "id": 6,
+      "time": "2026-12-08T18:00:00+05:30",
+      "timeApprox": true,
+      "label": "CCTV sighting - Day 4 evening",
+      "place": "Rescue centre campus (exact camera not stated)",
+      "lat": 12.8880,
+      "lng": 80.0870,
+      "precision": "inferred",
+      "detail": "Forest department posted CCTV footage from about 6 pm. Location not published - plotted at campus centre.",
+      "sources": [
+        { "title": "Asianet Newsable", "url": "https://newsable.asianetnews.com/india/tiger-t-37-spotted-on-camera-again-kumki-elephants-join-5-day-search-to-capture-elusive-big-cat-watch-articleshow-1zgnzw3" },
+        { "title": "Daily Jagran", "url": "https://www.thedailyjagran.com/india/news/vandalur-tiger-rescue-enters-fifth-day-elephants-deployed-as-big-cat-evades-capture-spotted-in-fresh-video-10339242" }
+      ]
+    },
+    {
+      "id": 7,
+      "time": "2026-12-09T04:45:00+05:30",
+      "timeApprox": false,
+      "label": "LATEST: CCTV sighting - Day 5",
+      "place": "Rescue centre campus (exact camera not stated)",
+      "lat": 12.8858,
+      "lng": 80.0885,
+      "precision": "inferred",
+      "detail": "Fourth reported sighting, at about 4:45 am. Kumki elephants Bomman and Giri brought in; 300+ personnel deployed. Madras High Court ordered live capture; next hearing Dec 11.",
+      "sources": [
+        { "title": "Asianet Newsable", "url": "https://newsable.asianetnews.com/india/tiger-t-37-spotted-on-camera-again-kumki-elephants-join-5-day-search-to-capture-elusive-big-cat-watch-articleshow-1zgnzw3" },
+        { "title": "Daily Jagran", "url": "https://www.thedailyjagran.com/india/news/vandalur-tiger-rescue-enters-fifth-day-elephants-deployed-as-big-cat-evades-capture-spotted-in-fresh-video-10339242" }
+      ]
+    }
+  ]
+}
